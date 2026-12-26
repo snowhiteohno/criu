@@ -434,6 +434,7 @@ TST_FILE	=				\
 		mnt_ext_file_bind_auto		\
 
 TST_DIR		=				\
+		landlock00			\
 		cwd00				\
 		cwd01				\
 		cwd02				\
