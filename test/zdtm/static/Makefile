@@ -256,6 +256,7 @@ TST_NOFILE	:=				\
 		seccomp_filter_threads			\
 		seccomp_filter_inheritance		\
 		seccomp_no_new_privs		\
+		landlock01			\
 		different_creds			\
 		vsx				\
 		bridge				\
